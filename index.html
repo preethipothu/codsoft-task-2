@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preethi | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<header id="header">
+  <nav>
+    <div class="logo">Preethi</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" id="menuToggle">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <div class="profile-wrap">
+      <img src="profile.png" alt="Preethi" class="profile-img"
+        onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22140%22 height=%22140%22><rect width=%22140%22 height=%22140%22 rx=%2270%22 fill=%22%230d1826%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2248%22 fill=%22%2300e5ff%22>P</text></svg>'">
+      <div class="profile-ring"></div>
+    </div>
+    <h1>Hi, I'm <span>Preethi</span> 👋</h1>
+    <div class="typing-wrap">
+      <span id="typingText"></span><span class="cursor"></span>
+    </div>
+    <p class="hero-desc">
+      Passionate ECE student exploring Cloud Computing,
+      AI/ML and modern web technologies.
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">
+        <i class="fas fa-rocket"></i> View Projects
+      </a>
+      <a href="resume.pdf" download class="btn btn-outline">
+        <i class="fas fa-download"></i> Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about reveal">
+  <div class="section-header">
+    <span class="section-label">Who I Am</span>
+    <h2 class="section-title">About Me</h2>
+  </div>
+  <div class="about-card">
+    <p>
+      Motivated Electronics and Communication Engineering student with strong
+      interest in cloud technologies, AI/ML and software development. Passionate
+      about building innovative and impactful technical solutions that bridge
+      hardware intuition with software intelligence.
+    </p>
+  </div>
+</section>
+
+<section id="skills" class="skills reveal">
+  <div class="section-header">
+    <span class="section-label">What I Know</span>
+    <h2 class="section-title">Technical Skills</h2>
+  </div>
+  <div class="skill-grid">
+    <div class="skill-chip"><span class="skill-dot"></span>Python</div>
+    <div class="skill-chip"><span class="skill-dot"></span>Java</div>
+    <div class="skill-chip"><span class="skill-dot"></span>HTML</div>
+    <div class="skill-chip"><span class="skill-dot"></span>CSS</div>
+    <div class="skill-chip"><span class="skill-dot"></span>JavaScript</div>
+    <div class="skill-chip"><span class="skill-dot"></span>Git</div>
+    <div class="skill-chip"><span class="skill-dot"></span>VS Code</div>
+    <div class="skill-chip"><span class="skill-dot"></span>Cloud Computing</div>
+  </div>
+</section>
+
+<section id="projects" class="projects reveal">
+  <div class="section-header">
+    <span class="section-label">What I've Built</span>
+    <h2 class="section-title">Projects</h2>
+  </div>
+  <div class="project-grid">
+    <div class="project-card">
+      <div class="project-num">01</div>
+      <h3>Wi-Fi Robotic Arm</h3>
+      <p>Android app controlled robotic arm using Wi-Fi communication and IoT protocols for real-time remote control.</p>
+      <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="project-card">
+      <div class="project-num">02</div>
+      <h3>Engine Locking System</h3>
+      <p>Smart alcohol detection system that automatically disables vehicle ignition for enhanced road safety.</p>
+      <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="project-card">
+      <div class="project-num">03</div>
+      <h3>PCB Design Workshop</h3>
+      <p>Hands-on PCB design, simulation and circuit prototyping with industry-standard EDA tools.</p>
+      <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <div class="section-header">
+    <span class="section-label">Let's Talk</span>
+    <h2 class="section-title">Contact Me</h2>
+  </div>
+  <div class="contact-card">
+    <a href="mailto:preethipothu17@gmail.com" class="contact-email">
+      <i class="fas fa-envelope"></i>
+      preethipothu17@gmail.com
+    </a>
+    <div class="social-row">
+      <a href="https://github.com/preethipothu" target="_blank" class="social-btn">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <a href="https://linkedin.com/in/preethi-pothu-a9b5b0398" target="_blank" class="social-btn">
+        <i class="fab fa-linkedin"></i> LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Preethi &mdash; Built with passion ✦</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
